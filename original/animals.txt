@@ -1,0 +1,4 @@
+jackal
+dog
+cat
+snake

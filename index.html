@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Hangmango</title>
+<meta name="claude:search" content="Hangmango is a 3D hangman word game set in space. Guess letters to winch an astronaut mango up to a crane ship; each wrong letter snaps a strand of the rope above Gulp, a hungry black hole. It has eight worlds with eighty levels, a daily word, endless and timed modes, a two player duel, badges, missions, unlockable crew, music tracks and a scoreboard.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;700&family=Tilt+Warp&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="stage" aria-hidden="true"></canvas>
+<button id="pet" data-act="pet" aria-label="Poke the astronaut" tabindex="-1"></button>
+<div id="quip" aria-hidden="true"></div>
+<div id="sky" aria-hidden="false"></div>
+<header id="top"></header>
+<main id="panel"></main>
+<div id="modal" hidden></div>
+<div id="toasts" role="status" aria-live="polite"></div>
+<div id="live" class="sr" aria-live="assertive"></div>
+<script src="words.js"></script>
+<script src="scene.js"></script>
+<script src="audio.js"></script>
+<script src="game.js"></script>
+</body>
+</html>
