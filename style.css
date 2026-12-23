@@ -11,8 +11,8 @@ svg.i{ width:1.3em; height:1.3em; fill:none; stroke:currentColor; stroke-width:2
 
 #stage{ position:fixed; inset:0; width:100%; height:100%; display:block; }
 #pet{ position:fixed; width:120px; height:170px; border-radius:60px; transform:translate(-50%,-40%); }
-#quip{ position:fixed; left:0; top:0; background:#fff; color:var(--ink); border-radius:18px 18px 18px 4px; padding:8px 14px; font-weight:500; font-size:15px; max-width:190px; opacity:0; transform-origin:0 100%; transition:opacity .15s; pointer-events:none; line-height:1.25; }
-#quip.on{ opacity:1; }
+#quip,#gquip{ position:fixed; left:0; top:0; background:#fff; color:var(--ink); border-radius:18px 18px 18px 4px; padding:8px 14px; font-weight:500; font-size:15px; max-width:190px; opacity:0; transform-origin:0 100%; transition:opacity .15s; pointer-events:none; line-height:1.25; }
+#quip.on,#gquip.on{ opacity:1; }
 #sky{ position:fixed; inset:0; pointer-events:none; overflow:hidden; } #sky>*{ pointer-events:auto; }
 
 /* ---- layout: the stage keeps whatever the panel leaves free ---- */
@@ -100,3 +100,7 @@ body.still *,body.still *::before{ animation:none!important; transition:none!imp
 body.still .comet{ left:40vw; top:12vh; } @media (prefers-reduced-motion:reduce){ *,*::before,*::after{ animation:none!important; transition:none!important; } .comet{ left:40vw; top:12vh; } }
 
 claude-share{ --claude-height:44px; --claude-radius:22px; --claude-background:#f8f9f6; --claude-color:#17132b; --claude-font-family:Lexend,sans-serif; }
+
+#gquip{ background:var(--ink); color:#fff; border-radius:18px 18px 18px 4px; max-width:160px; }
+.pow em.buy{ background:var(--sun); color:var(--ink); display:inline-flex; align-items:center; gap:3px; } .pow em.buy .i{ color:var(--ink); font-size:12px; }
+@media (min-width:481px){ .pow:has(.buy)>.i{ display:none; } }

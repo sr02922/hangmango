@@ -61,6 +61,8 @@ const Sound = (() => {
     badge(){ const t=ac.currentTime; [72,76,79,84].forEach((n,i)=>tone(hz(n),t+i*.09,.45,{type:'triangle',g:.2})); },
     event(){ const t=ac.currentTime; tone(320,t,.4,{g:.2,slide:1250}); tone(480,t+.12,.4,{g:.14,slide:1700}); },
     chomp(){ const t=ac.currentTime; tone(70,t,.25,{type:'sawtooth',g:.3,slide:40}); hiss(t+.05,.1,{f:500,g:.3}); },
+    bonk(){ const t=ac.currentTime; tone(240,t,.16,{type:'square',g:.13,slide:90}); tone(95,t,.2,{g:.4,slide:50}); hiss(t,.05,{f:1400,g:.2}); },
+    warp(){ const t=ac.currentTime; hiss(t,1.5,{f:300,q:.8,g:.28,slide:6500}); tone(90,t,1.3,{type:'sawtooth',g:.09,slide:720}); },
     tick(){ tone(1100,ac.currentTime,.04,{type:'square',g:.05}); },
     unlock(){ const t=ac.currentTime; hiss(t,.4,{f:500,slide:7000,g:.15}); [60,67,72,76,84].forEach((n,i)=>tone(hz(n),t+.25+i*.06,.7,{type:'triangle',g:.18})); },
   };
